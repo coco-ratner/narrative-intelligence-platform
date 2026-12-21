@@ -1,0 +1,47 @@
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+
+# Raw and intermediate datasets
+data/raw/
+data/processed/
+data/evaluation/
+
+# Model and embedding artifacts
+*.npy
+*.joblib
+*.pkl
+*.pickle
+
+# Local outputs
+*.log
+*.tmp
+
+# Private manual narrative extraction scripts
+src/add_a001_claims.py
+src/save_c3_1_batch.py
+src/save_c5_0_batch.py
+
+# Private manual narrative extraction scripts
+src/add_a*_claims.py
+src/update_a*_extraction.py
+src/save_c*_batch.py
+
+# Private article-level inspection scripts
+src/inspect_c3_article_content.py
+src/inspect_c3_unstable_articles.py
+src/inspect_c4_article_content.py
+src/inspect_c4_unstable_articles.py
+src/inspect_c5_unstable_articles.py
