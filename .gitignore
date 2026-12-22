@@ -45,3 +45,6 @@ src/inspect_c3_unstable_articles.py
 src/inspect_c4_article_content.py
 src/inspect_c4_unstable_articles.py
 src/inspect_c5_unstable_articles.py
+
+# Early initialization script
+src/first_script.py
